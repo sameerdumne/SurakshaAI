@@ -15,6 +15,7 @@ export default function HomePage() {
           <div className="mx-auto w-full max-w-3xl px-6 pt-8 pb-4">
             <BrandLogo />
           </div>
+          hihihihihi
           <LanguageSelector onSelect={(lang) => setLanguage(lang)} />
         </div>
       ) : (
